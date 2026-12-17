@@ -9,7 +9,7 @@ An AI agent chatbot that decides on its own when to search the web, built with L
 - Toggle web search on or off
 
 ## Tech Stack
-Python, LangChain, LangGraph, Groq API, Tavily, FastAPI, Pydantic, Streamlit
+Python, LangChain, LangGraph, Groq API, Tavily, FastAPI, Pydantic, Streamlit, AI_Agents
 
 ## Architecture
 Streamlit UI → FastAPI backend (/chat) → LangChain agent → Groq LLM + Tavily search
